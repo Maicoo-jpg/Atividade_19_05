@@ -1,0 +1,32 @@
+[
+    {
+        "servico": "Vacinação Drive-Thru",
+        "detalhes": "Serviço de Vacinação Rápida, apresentar documento.",
+        "vagas": 502
+    },
+    {
+        "servico": "Mutirão de Catarata,",
+        "detalhes": "é uma ação social ou de saúde pública focada em realizar exames oftalmológicos de triagem e cirurgias gratuitas para tratar a catarata.",
+        "vagas": 800
+    },
+    {
+        "servico": "Campanha de Doação de Sangue",
+        "detalhes": "Ação para coleta de sangue com atendimento rápido, necessário documento oficial.",
+        "vagas": 350
+    },
+    {
+        "servico": "Mutirão de Exames Preventivos",
+        "detalhes": "Realização gratuita de exames de rotina e prevenção, mediante agendamento.",
+        "vagas": 600
+    },
+    {
+        "servico": "Atendimento Odontológico Básico",
+        "detalhes": "Consultas para avaliação, limpeza e orientação bucal gratuitas.",
+        "vagas": 420
+    },
+    {
+        "servico": "Triagem Cardiológica",
+        "detalhes": "Avaliação inicial com aferição de pressão, eletrocardiograma e encaminhamento médico.",
+        "vagas": 280
+    }
+]

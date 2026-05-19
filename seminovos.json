@@ -1,0 +1,38 @@
+[
+  {
+    "unidade": "Unidade Básica de Saúde de Iracema",
+    "tipo": "UBS",
+    "pontos_positivos": "Atendimento humanizado, forte cobertura vacinal e bom acompanhamento infantil nas regiões periféricas.",
+    "pontos_negativos": "Limitação de especialistas, alta demanda em horários de pico e escassez ocasional de insumos básicos."
+  },
+  {
+    "unidade": "Tomógrafo Multislice 128 canais",
+    "tipo": "Equipamento Hospitalar",
+    "pontos_positivos": "Alta precisão diagnóstica, rapidez na realização de exames e redução no tempo de espera para laudos.",
+    "pontos_negativos": "Necessidade de manutenção especializada, alto custo operacional e períodos de indisponibilidade técnica."
+  },
+  {
+    "unidade": "Unidade de Saúde Maria Joaquina de Andrade",
+    "tipo": "Hospital",
+    "pontos_positivos": "UTI modernizada, monitoramento automatizado eficiente e equipe preparada para atendimentos críticos.",
+    "pontos_negativos": "Déficit de leitos intensivos, necessidade de ampliação estrutural e sobrecarga em plantões noturnos."
+  },
+  {
+    "unidade": "UBS - ESF Portinho",
+    "tipo": "UBS",
+    "pontos_positivos": "Distribuição eficiente de medicamentos, acompanhamento contínuo de pacientes crônicos e boa atuação preventiva.",
+    "pontos_negativos": "Falta periódica de medicamentos específicos, lentidão no agendamento e limitação de consultas presenciais."
+  },
+  {
+    "unidade": "Nascer do Sol",
+    "tipo": "Posto Laboratorial",
+    "pontos_positivos": "Rapidez na coleta de exames, envio automatizado de resultados e bom fluxo operacional.",
+    "pontos_negativos": "Capacidade limitada de atendimento diário, necessidade de expansão da equipe técnica e falhas ocasionais no sistema."
+  },
+  {
+    "unidade": "Unidade de Saúde da Família João Bridi Filho",
+    "tipo": "USF",
+    "pontos_positivos": "Monitoramento contínuo eficaz, bom suporte a pacientes críticos e equipe multiprofissional integrada.",
+    "pontos_negativos": "Carência de equipamentos reserva, necessidade de atualização tecnológica e manutenção corretiva frequente."
+  }
+]

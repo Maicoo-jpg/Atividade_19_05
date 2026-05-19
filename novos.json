@@ -1,0 +1,32 @@
+[
+    {
+        "unidade": "Unidade Básica de Saúde de Iracema",
+        "descricao": "Nova unidade itinerante para consultas infantis, vacinação e acompanhamento básico em bairros periféricos.",
+        "foto": "Uni_1.jpg"
+    },
+    {
+        "unidade": "Tomógrafo Multislice 128 canais",
+        "descricao": "Equipamento de alta precisão para exames de imagem com menor tempo de escaneamento e maior resolução diagnóstica.",
+        "foto": "Uni_2.jpg"
+    },
+    {
+        "unidade": "Unidade de Saúde Maria Joaquina de Andrade",
+        "descricao": "Com novos equipamentos incorporado às UTIs com monitoramento automatizado e ajuste respiratório em tempo real.",
+        "foto": "Uni_3.jpg"
+    },
+    {
+        "unidade": "UBS - ESF Portinho",
+        "descricao": "Com novos medicamentos de ação prolongada incluído no catálogo para tratamento contínuo de pacientes diabéticos.",
+        "foto": "Uni_4.jpg"
+    },
+    {
+        "unidade": "Nascer do Sol",
+        "descricao": "Novo posto para realização rápida de exames laboratoriais e envio automatizado de resultados.",
+        "foto": "Uni_5.jpeg"
+    },
+    {
+        "unidade": "Unidade de Saúde da Família João Bridi Filho",
+        "descricao": "Com novos equipamentos incorporados para monitoramento contínuo de sinais vitais em pacientes críticos.",
+        "foto": "Uni_6.jpg"
+    }
+]
